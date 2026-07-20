@@ -12,7 +12,7 @@ Frontend Engineer, currently deepening backend skills
 
 ## Projects
 - [Student App] — in progress, Next.js + Prisma
-- [Quiz App] — completed, React
+- [Quiz App](https://github.com/LA1385/quiz-app) — completed, React
 - [Hackathon Project] — team collaboration
 
 <!--
